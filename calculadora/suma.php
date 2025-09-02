@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Sumar dos números</title>
+</head>
+<body>
+    <form action="calcular.php" method="post">
+        <label for="num1">Número 1:</label>
+        <input type="number" id="num1" name="num1" required>
+        <br>
+        <label for="num2">Número 2:</label>
+        <input type="number" id="num2" name="num2" required>
+        <br>
+        <button type="submit">Sumar</button>
+    </form>
+</body>
+</html>
